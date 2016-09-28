@@ -7,7 +7,7 @@ Run certbot-auto
 ```
 
 It will provide you with something like this. Don't press Enter yet!!:
-``` sh
+``` 
 Make sure your web server displays the following content at
 http://www.pdpdmeetup.com/.well-known/acme-challenge/fWHI3SJWItBWKR9khrIM0ICS4ZzR0T6k-z0P84SksYM before continuing:
 
@@ -27,19 +27,18 @@ s.serve_forever()"
 Press ENTER to continue
 ```
 
-Update the following files (in your editor or a new terminal window)
+Update (in your editor or a new terminal window) `pdpdmeetup/templates/ssl.html`:
 ``` html
-# Update pdpdmeetup/templates/ssl.html to this:
 qK36hUj09uX6GeARMsKWKxTbrzdPl8QBbDhPFTrV1WA.k-xVmsE7cZ-Wwg6qxk25eUm0VvB44qhKruWYJOr_mjc
 ```
 
+And `pdpdmeetup/urls.py`:
 ``` python
-# Update pdpdmeetup/urls.py to this:
 # ...
-#                  url(
-#                      r'^\.well-known/acme-challenge/qK36hUj09uX6GeARMsKWKxTbrzdPl8QBbDhPFTrV1WA',
-#                      TemplateView.as_view(template_name="ssl.html")
-#                  )
+                  url(
+                      r'^\.well-known/acme-challenge/qK36hUj09uX6GeARMsKWKxTbrzdPl8QBbDhPFTrV1WA',
+                      TemplateView.as_view(template_name="ssl.html")
+                  )
 # ...
 ```
 
