@@ -64,7 +64,7 @@ IMPORTANT NOTES:
 
 Update certs on Heroku
 ``` sh
-sudo heroku certs:update /etc/letsencrypt/live/www.pdpdmeetup.com/fullchain.pem /etc/letsencrypt/live/wwwpdpdmeetup.com/privkey.pem
+sudo heroku certs:update /etc/letsencrypt/live/www.pdpdmeetup.com/fullchain.pem /etc/letsencrypt/live/www.pdpdmeetup.com/privkey.pem
 ```
 
 You'll get this message
